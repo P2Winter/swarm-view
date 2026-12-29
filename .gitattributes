@@ -1,4 +1,4 @@
 * text=auto eol=lf
-*.cmd text eol=crlf
+*.cmd -text
 *.jpg binary
 *.png binary
